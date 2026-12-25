@@ -14,15 +14,12 @@ concurrency:
   group: pages
 
 jobs:
-  deploy:
+  build:
     # While the repository is private there is nothing to publish.
     if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # Stops here when a secret is missing, so a page with gaps never goes online.
       - run: python3 build.py
         env:
@@ -32,9 +29,18 @@ jobs:
           EMAIL: ${{ secrets.EMAIL }}
           MAIL_PROVIDER: ${{ secrets.MAIL_PROVIDER }}
           VAT_ID: ${{ secrets.VAT_ID }}
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+
+  # A job of its own: right after the upload, GitHub may not list the artifact yet.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
