@@ -19,6 +19,11 @@ python3 build.py --preview   # baut nach _site, fehlende Angaben sind gelb marki
 
 Solange das Repo privat ist, überspringt der Workflow alles.
 
+## Suchmaschinen
+
+Jede Seite trägt `noindex, noarchive`, damit die Anschrift nicht in Suchergebnissen auftaucht. Google, Bing und andere
+seriöse Suchmaschinen halten sich daran, fremde Sammelprogramme müssen es nicht.
+
 ## Texte ändern
 
 Die Texte liegen in `content/de` und `content/en`. Ändert sich die Datenschutzerklärung, auch `POLICY_DATE` in `build.py`
