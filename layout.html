@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#0e1016">
+<link rel="icon" href="{{root}}icon.png">
+<link rel="apple-touch-icon" href="{{root}}icon.png">
+<link rel="alternate" hreflang="{{other_lang}}" href="{{other_url}}">
+<link rel="stylesheet" href="{{root}}style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="{{home}}" aria-label="Pigmo"><i>P</i><i>i</i><i>g</i><i>m</i><i>o</i></a>
+<a class="lang" href="{{other_url}}" lang="{{other_lang}}" hreflang="{{other_lang}}">{{other_name}}</a>
+</header>
+<main class="{{kind}}">
+{{content}}
+</main>
+<footer>
+<nav>{{nav}}</nav>
+<p>© {{year}} Tim Stürenburg</p>
+</footer>
+</body>
+</html>
