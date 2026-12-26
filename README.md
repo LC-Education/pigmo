@@ -10,7 +10,7 @@ python3 build.py --preview   # baut nach _site, fehlende Angaben sind gelb marki
 ## Veröffentlichen
 
 1. Unter *Settings → Secrets and variables → Actions* anlegen: `STREET`, `CITY`, `PHONE`, `EMAIL`, `MAIL_PROVIDER` (Name
-   und Ort des E-Mail-Anbieters). `VAT_ID` nur, falls vorhanden. So stehen die Angaben nicht im Git-Verlauf, auf der
+   und Anschrift der EU-Vertreterin von Proton). `VAT_ID` nur, falls vorhanden. So stehen die Angaben nicht im Git-Verlauf, auf der
    fertigen Seite sind sie aber öffentlich.
 2. Repo öffentlich schalten.
 3. Unter *Settings → Pages* als Quelle *GitHub Actions* wählen.

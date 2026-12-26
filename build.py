@@ -24,7 +24,7 @@ FIELDS = {
     "CITY": ("PLZ und Ort", "Postal code and city"),
     "PHONE": ("Telefonnummer", "Phone number"),
     "EMAIL": ("E-Mail-Adresse", "Email address"),
-    "MAIL_PROVIDER": ("E-Mail-Anbieter, Ort", "Email provider, city"),
+    "MAIL_PROVIDER": ("EU-Vertreterin von Proton, Anschrift", "Proton's EU representative, address"),
 }
 OPTIONAL = {"VAT_ID"}  # its paragraph disappears when empty
 
