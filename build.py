@@ -45,7 +45,7 @@ PAGES = {
 }
 NAMES = {"de": "Deutsch", "en": "English"}
 # Date of the last change to the privacy policy. Change it together with the text.
-POLICY_DATE = {"de": "25. Dezember 2026", "en": "December 25, 2026"}
+POLICY_DATE = {"de": "26. Dezember 2026", "en": "December 26, 2026"}
 
 
 def fill(template, values):
